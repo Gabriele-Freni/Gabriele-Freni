@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there! 👋 I'm Gabriele
 
-<!--
-**Gabriele-Freni/Gabriele-Freni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🎓 Biomedical Engineer | MSc Student in Bioengineering @ University of Messina**
 
-Here are some ideas to get you started:
+I am passionate about bridging the gap between healthcare and software development. My core focus is on biosignal processing, machine learning, and building standalone applications that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+- **Proficient / Core:** Python, VS Code, Jupyter, Git
+- **Familiar with:** C, C++
+- **Concepts & Domains:** ECG & EMG Signal Processing, Machine Learning, Healthcare Data
+
+### 🌱 Currently working on
+- Starting my Master's Degree in Bioengineering.
+- Learning version control with Git and GitHub.
+
+📫 **How to reach me:**
